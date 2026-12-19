@@ -64,7 +64,20 @@ const people=[
    There is intentionally NO public upload form or upload button.
    Example: const workFiles = [["works/janel-eq1.jpg",null,null], ...];
 */
-const workFiles=people.map(()=>[null,null,null]);
+const workFiles=[
+["works/janel-eq1.jpg","works/janel-eq2.jpg","works/janel-eq3.jpg"],
+["works/shane-eq1.jpg","works/shane-eq2.jpg","works/shane-eq3.jpg"],
+["works/louiz-eq1.jpg","works/louiz-eq2.jpg","works/louiz-eq3.jpg"],
+["works/keirshann-eq1.jpg","works/keirshann-eq2.jpg","works/keirshann-eq3.jpg"],
+["works/samantha-eq1.jpg","works/samantha-eq2.jpg","works/samantha-eq3.jpg"],
+["works/pit-eq1.jpg","works/pit-eq2.jpg","works/pit-eq3.jpg"],
+["works/ramm-eq1.jpg","works/ramm-eq2.jpg","works/ramm-eq3.jpg"],
+["works/michael-eq1.jpg","works/michael-eq2.jpg","works/michael-eq3.jpg"],
+["works/jerald-eq1.jpg","works/jerald-eq2.jpg","works/jerald-eq3.jpg"],
+["works/adrian-eq1.jpg","works/adrian-eq2.jpg","works/adrian-eq3.jpg"],
+["works/richie-eq1.jpg","works/richie-eq2.jpg","works/richie-eq3.jpg"],
+["works/ashley-eq1.jpg","works/ashley-eq2.jpg","works/ashley-eq3.jpg"]
+];
 let current=0,eq=0,favs=new Set(),mode="all";
 const grid=document.getElementById("membersGrid");
 function draw(){let query=document.getElementById("search").value.toLowerCase();let list=people.map((p,i)=>({p,i})).filter(x=>x.p[0].toLowerCase().includes(query)&&(mode==="all"||favs.has(x.i)));
